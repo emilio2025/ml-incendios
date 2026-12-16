@@ -1,0 +1,11 @@
+# carpeta creada por una extensión de VS Code (no es del proyecto)
+.github/
+
+# datos intermedios pesados: se regeneran ejecutando los notebooks
+datos/_meses/
+datos/_parches/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
